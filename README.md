@@ -171,7 +171,7 @@ const ignisMT = {
 
 <!-- Gráfico de actividad de contribuciones -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ignismt&theme=react-dark&bg_color=0d1117&hide_border=true&line=ff4444&point=ff4444&color=c9d1d9&area_color=ff4444&area=true" width="100%">
+  <img src="https://github-readme-activity-graph-xi-ashy.vercel.app/graph?username=ignismt&theme=react-dark&bg_color=0d1117&hide_border=true&line=ff4444&point=ff4444&color=c9d1d9&area_color=ff4444&area=true" width="100%">
 </div>
 
 <!-- ============================================= -->
